@@ -29,7 +29,7 @@ const INFRASTRUCTURE_PLANS = [
   {
     title: "Server Colocation",
     description: "Rack space for your own servers in Faridabad, Mohali and Kalka. 1U to full rack, 24×7 remote hands.",
-    price: "from ₹1,450/mo per 1U + GST",
+    price: "from ₹2,500/mo per 1U + GST",
     linkText: "Explore colocation →",
     href: "/data-center-services/colocation",
     icon: HardDrive,

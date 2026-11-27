@@ -8,6 +8,8 @@ import { PILLARS } from "@/data/services";
 import { SERVICE_DETAILS } from "@/data/serviceDetails";
 import FaqAccordion from "@/components/site/FaqAccordion";
 import InlineLinks from "@/components/site/InlineLinks";
+import ColocationSections from "@/components/site/ColocationSections";
+import { COLOCATION_SEO } from "@/data/colocation";
 import { useSeo } from "@/lib/seo";
 import { formatCmsPrice, useCmsPlans, useCmsServices } from "@/lib/cms";
 import { ArrowRight, Check, Clock } from "lucide-react";
@@ -31,9 +33,10 @@ const ServicePage = () => {
     window.scrollTo(0, 0);
   }, [pillarSlug, serviceSlug]);
 
+  const isColocation = pillarSlug === "data-center-services" && serviceSlug === "colocation";
   useSeo({
-    title: service ? `${service.name} | ${pillar!.name} | WularData` : "Page not found | WularData",
-    description: service ? service.longDesc.slice(0, 155) : undefined,
+    title: !service ? "Page not found | WularData" : isColocation ? COLOCATION_SEO.title : `${service.name} | ${pillar!.name} | WularData`,
+    description: !service ? undefined : isColocation ? COLOCATION_SEO.description : service.longDesc.slice(0, 155),
     path: `/${pillarSlug}/${serviceSlug}`,
   });
 
@@ -91,6 +94,7 @@ const ServicePage = () => {
                 </li>
               ))}
             </ul>
+            {isColocation && <ColocationSections />}
           </div>
 
           <aside className="rounded-lg border bg-secondary p-6 h-fit">
