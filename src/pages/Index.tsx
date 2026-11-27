@@ -272,6 +272,18 @@ const Index = () => {
           <div className="mb-10">
             <h2 className="text-3xl md:text-4xl font-extrabold">Dedicated Servers, Cloud &amp; Colocation Plans in India</h2>
             <p className="mt-3 max-w-3xl text-sm text-muted-foreground md:text-base">
+              Run your workloads on{" "}
+              <a href="/data-center-services/dedicated-servers" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">dedicated servers</a>{" "}
+              or flexible{" "}
+              <a href="/data-center-services/vps" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">VPS and cloud servers</a>, bring your own
+              hardware with{" "}
+              <a href="/data-center-services/colocation" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">server colocation</a>, host apps on{" "}
+              <a href="/data-center-services/application-hosting" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">managed application hosting</a>,
+              and add{" "}
+              <a href="/data-center-services/storage-provisioning" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">block and object storage</a> -
+              all in WularData&apos;s own data centres in Delhi NCR, Chandigarh and Kalka.
+            </p>
+            <p className="mt-3 max-w-3xl text-sm text-muted-foreground md:text-base">
               Hosted in WularData&apos;s own data centres in Faridabad (Delhi NCR), Mohali (Chandigarh Tricity) and Kalka (serving Himachal). INR pricing, GST invoice, no dollar billing.
             </p>
           </div>
@@ -321,7 +333,12 @@ const Index = () => {
       {/* Hosting services */}
       <section className="pb-16 md:pb-24">
         <div className="container-wd">
-          <h2 className="mb-8 text-3xl font-extrabold md:text-4xl">Domains, Web Hosting &amp; Business Email</h2>
+          <h2 className="text-3xl font-extrabold md:text-4xl">Domains, Web Hosting &amp; Business Email</h2>
+          <p className="mt-3 mb-8 max-w-3xl text-sm text-muted-foreground md:text-base">
+            Need software built as well? Our{" "}
+            <a href="/hosting-services/app-development" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">business application development</a>{" "}
+            team designs, builds and maintains custom web applications for Indian businesses.
+          </p>
           <div className="grid gap-5 md:grid-cols-3">
             {HOSTING_PLANS.map(plan => {
               const Icon = plan.icon;

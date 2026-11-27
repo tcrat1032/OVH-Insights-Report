@@ -17,6 +17,8 @@ export type ServiceDetail = {
   plans?: { heading: string; note?: string; items: ServicePlan[] };
   useCases?: { heading: string; body: string }[];
   faqs?: ServiceFaq[];
+  /** Optional "Related services" paragraph shown just above the contact band. */
+  related?: { heading: string; body: string };
 };
 
 export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
@@ -25,6 +27,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
       "WularData provides secure colocation for customer-owned servers in Delhi NCR, Chandigarh and Kalka, with space available from a single 1U server to a full rack.",
       "Every deployment includes redundant power and connectivity, monitored facility access, DDoS protection and 24×7 remote hands support from engineers based in India.",
     ],
+    related: {
+      heading: "Related services",
+      body: "Prefer not to buy hardware? Rent a [dedicated server](/data-center-services/dedicated-servers) or a [VPS](/data-center-services/vps), and add [block or object storage](/data-center-services/storage-provisioning) for backups and archives.",
+    },
   },
   "data-center-services/connectivity-and-cdn": {
     overview: [

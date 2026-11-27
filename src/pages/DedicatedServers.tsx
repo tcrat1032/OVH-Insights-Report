@@ -425,6 +425,20 @@ const DedicatedServers = () => {
         </div>
       </section>
 
+      {/* Related services */}
+      <section className="section">
+        <div className="container-wd max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Related services</h2>
+          <p className="text-muted-foreground">
+            Need something smaller? Start with a{" "}
+            <a href="/data-center-services/vps" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">VPS</a>. Own your hardware? Use{" "}
+            <a href="/data-center-services/colocation" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">server colocation</a>. Need more
+            capacity? Add{" "}
+            <a href="/data-center-services/storage-provisioning" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">block or object storage</a>.
+          </p>
+        </div>
+      </section>
+
       <CTABand />
     </PublicLayout>
   );

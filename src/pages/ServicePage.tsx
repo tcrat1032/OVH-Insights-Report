@@ -7,6 +7,7 @@ import CTABand from "@/components/site/CTABand";
 import { PILLARS } from "@/data/services";
 import { SERVICE_DETAILS } from "@/data/serviceDetails";
 import FaqAccordion from "@/components/site/FaqAccordion";
+import InlineLinks from "@/components/site/InlineLinks";
 import { useSeo } from "@/lib/seo";
 import { formatCmsPrice, useCmsPlans, useCmsServices } from "@/lib/cms";
 import { ArrowRight, Check, Clock } from "lucide-react";
@@ -187,6 +188,17 @@ const ServicePage = () => {
           </div>
         </div>
       </section>
+
+      {detail?.related && (
+        <section className="section">
+          <div className="container-wd max-w-3xl">
+            <h2 className="text-2xl font-bold mb-4">{detail.related.heading}</h2>
+            <p className="text-muted-foreground">
+              <InlineLinks text={detail.related.body} />
+            </p>
+          </div>
+        </section>
+      )}
 
       <CTABand />
     </PublicLayout>

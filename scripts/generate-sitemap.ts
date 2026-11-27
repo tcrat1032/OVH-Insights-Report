@@ -22,7 +22,7 @@ const LAST_MODIFIED_BY_ROUTE: Record<string, string> = {
   "/data-center-services/vps": "2026-11-27",
   "/data-center-services/colocation": "2026-11-27",
   "/data-center-services/application-hosting": "2026-10-15",
-  "/data-center-services/database-hosting": "2026-11-27",
+  "/data-center-services/database-hosting": "2026-10-21",
   "/data-center-services/storage-provisioning": "2026-10-15",
   "/data-center-services/backup-and-dr": "2026-10-15",
   "/data-center-services/connectivity-and-cdn": "2026-10-15",
