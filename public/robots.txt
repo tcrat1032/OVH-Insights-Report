@@ -5,6 +5,7 @@
 # Google
 User-agent: Googlebot
 Allow: /
+Disallow: /_prerender/
 Disallow: /auth
 Disallow: /reset-password
 Disallow: /portal
@@ -13,6 +14,7 @@ Disallow: /admin
 # Bing
 User-agent: Bingbot
 Allow: /
+Disallow: /_prerender/
 Disallow: /auth
 Disallow: /reset-password
 Disallow: /portal

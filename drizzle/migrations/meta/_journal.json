@@ -8,6 +8,13 @@
       "when": 1790007602946,
       "tag": "0000_restrict_cms_media_reads_to_published_pages",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795801503601,
+      "tag": "0001_restrict_cms_media_metadata_reads",
+      "breakpoints": true
     }
   ]
 }
