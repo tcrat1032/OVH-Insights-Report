@@ -282,6 +282,16 @@ const BackupAndDR = () => {
         </div>
       </section>
 
+      {/* Related services */}
+      <section className="section">
+        <div className="container-wd max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Related services</h2>
+          <p className="text-muted-foreground">
+            Keep backup copies on <a href="/data-center-services/storage-provisioning" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">storage provisioning</a>, run a DR site with <a href="/data-center-services/colocation" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">server colocation</a> or <a href="/data-center-services/dedicated-servers" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">dedicated servers</a>, and let our <a href="/it-infrastructure/it-managed-services" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">IT managed services</a> team run the recovery drills.
+          </p>
+        </div>
+      </section>
+
       <CTABand />
     </PublicLayout>
   );

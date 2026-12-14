@@ -33,6 +33,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     },
   },
   "data-center-services/connectivity-and-cdn": {
+    related: {
+      heading: "Related services",
+      body: "Connect your racks in [server colocation](/data-center-services/colocation) and [dedicated servers](/data-center-services/dedicated-servers), and put the CDN in front of [application hosting](/data-center-services/application-hosting) or [VPS hosting](/data-center-services/vps).",
+    },
     overview: [
       "WularData operates edge caching, anycast DNS and private interconnects alongside our Indian data centre footprint, so static assets, media and API responses are served close to your users instead of travelling back to a single origin on every request.",
       "Connectivity is sold either as a CDN service in front of an existing origin, or as a private link between your office, your colocation racks and our compute platform. DDoS mitigation is always on at the network edge and is not billed per attack.",
@@ -74,6 +78,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "hosting-services/domain-registration": {
+    related: {
+      heading: "Related services",
+      body: "Put your domain to work with [web hosting](/hosting-services/web-hosting) and [business email](/hosting-services/business-email), or have our team build your site with [app development](/hosting-services/app-development).",
+    },
     overview: [
       "Register, transfer and renew domains across more than 500 TLDs — including .in, .co.in, .com, .org and the newer generic extensions — from one dashboard, with DNS management and WHOIS privacy included rather than sold as add-ons.",
       "Because we also run the hosting and the mail platform, a domain bought here can be pointed at your website and mailboxes without waiting on a third-party registrar's support queue.",
@@ -99,6 +107,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "hosting-services/web-hosting": {
+    related: {
+      heading: "Related services",
+      body: "Get a name with [domain registration](/hosting-services/domain-registration), add [business email](/hosting-services/business-email), commission custom software through [app development](/hosting-services/app-development), or move up to [VPS hosting](/data-center-services/vps) when you need more resources.",
+    },
     overview: [
       "LiteSpeed-powered shared, business and reseller hosting on our own Indian infrastructure, with free Let's Encrypt SSL, daily backups and one-click WordPress. Support is handled by the same engineers who run the servers, not an outsourced first line.",
       "Every plan includes cPanel-style management, PHP version switching, MySQL databases, staging for WordPress sites and mailbox creation on your domain. Sites are hosted in India, so response times for Indian visitors do not depend on an overseas region.",
@@ -125,6 +137,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "hosting-services/app-development": {
+    related: {
+      heading: "Related services",
+      body: "Run what we build on [application hosting](/data-center-services/application-hosting), [web hosting](/hosting-services/web-hosting) or [VPS hosting](/data-center-services/vps), with data on [managed database hosting](/data-center-services/database-hosting).",
+    },
     overview: [
       "Our engineering team builds and maintains web and mobile applications — internal tools, customer portals, booking and billing systems, and integrations with the accounting or ERP software you already run.",
       "Projects are delivered in fixed-scope phases with a named engineer accountable for delivery. Because we also operate the infrastructure, the same team handles deployment, monitoring and the on-call rota after launch instead of handing you a codebase and walking away.",
@@ -151,6 +167,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "hosting-services/business-email": {
+    related: {
+      heading: "Related services",
+      body: "Start with [domain registration](/hosting-services/domain-registration), add a website with [web hosting](/hosting-services/web-hosting), and let our [IT managed services](/it-infrastructure/it-managed-services) team look after your users and devices.",
+    },
     overview: [
       "Ad-free mailboxes on your own domain with webmail, IMAP and SMTP, calendars, shared contacts and mobile sync — hosted on our Indian infrastructure so message content stays resident in India.",
       "Anti-spam and anti-virus filtering run in front of every mailbox, and SPF, DKIM and DMARC records are configured for your domain during setup so your mail is far less likely to land in a recipient's spam folder.",
@@ -177,6 +197,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "it-infrastructure/it-managed-services": {
+    related: {
+      heading: "Related services",
+      body: "Add on-site [hardware support](/it-infrastructure/hardware-support), plan a move with [consulting and migration](/it-infrastructure/consulting-and-migration), run workloads on [dedicated servers](/data-center-services/dedicated-servers) and protect them with [backup and DR](/data-center-services/backup-and-dr).",
+    },
     overview: [
       "We take responsibility for the day-to-day running of your servers, network and end-user IT: monitoring, patching, backup verification, incident response and change management, under a written SLA with a named technical account manager.",
       "This is aimed at businesses that need a working IT function without recruiting and retaining an internal team for it. We work on your existing infrastructure, whether that sits in our data centres, in your own server room or with another provider.",
@@ -203,6 +227,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "it-infrastructure/consulting-and-migration": {
+    related: {
+      heading: "Related services",
+      body: "After the move, hand day-to-day operations to [IT managed services](/it-infrastructure/it-managed-services), and land your workloads in [server colocation](/data-center-services/colocation), on [dedicated servers](/data-center-services/dedicated-servers) or on [VPS hosting](/data-center-services/vps).",
+    },
     overview: [
       "Migration and modernisation work: moving workloads out of an ageing server room, off an expensive hyperscaler bill, or from one platform to another — planned so the cutover is dull rather than dramatic.",
       "Engagements begin with discovery and total-cost modelling, so the decision to move is based on measured numbers from your own environment rather than a vendor's projection. If the honest answer is that a workload should stay where it is, we will say so.",
@@ -229,6 +257,10 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   },
 
   "it-infrastructure/hardware-support": {
+    related: {
+      heading: "Related services",
+      body: "Combine hardware cover with [IT managed services](/it-infrastructure/it-managed-services), house your equipment in [server colocation](/data-center-services/colocation), plan upgrades with [consulting and migration](/it-infrastructure/consulting-and-migration) and expand capacity with [storage provisioning](/data-center-services/storage-provisioning).",
+    },
     overview: [
       "Multi-vendor hardware support for servers, storage arrays, switches and firewalls across India — as an annual maintenance contract or on a per-incident basis, including equipment whose manufacturer warranty has expired.",
       "We hold spares for common platforms, so a failed disk, PSU or memory module is usually replaced from stock rather than waiting on an import. Coverage options range from next-business-day to four-hour response in the cities where we have engineers.",

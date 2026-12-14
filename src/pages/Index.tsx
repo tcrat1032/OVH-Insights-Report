@@ -5,9 +5,9 @@ import HeroSlider from "@/components/site/HeroSlider";
 import { Link } from "react-router-dom";
 import { ArrowRight, ShieldCheck, Server, Globe, Wrench, Cpu, HardDrive, Archive, CheckCircle2, Database, Mail, AppWindow } from "lucide-react";
 import { PILLARS } from "@/data/services";
-import dataCenterCardImg from "@/assets/data-center-card.png";
-import hostingServicesCardImg from "@/assets/hosting-services-card.png";
-import itInfrastructureCardImg from "@/assets/it-infrastructure-card.png";
+import dataCenterCardImg from "@/assets/data-center-card.png?w=128&format=webp&quality=80";
+import hostingServicesCardImg from "@/assets/hosting-services-card.png?w=128&format=webp&quality=80";
+import itInfrastructureCardImg from "@/assets/it-infrastructure-card.png?w=128&format=webp&quality=80";
 
 const INFRASTRUCTURE_PLANS = [
   {
@@ -215,11 +215,11 @@ const Index = () => {
                   <div className="relative">
                     <div className="h-14 w-14 rounded-md bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-5 overflow-hidden">
                       {p.slug === "data-center-services" ? (
-                        <img src={dataCenterCardImg} alt="Data center building" className="h-full w-full object-cover" />
+                        <img src={dataCenterCardImg} width={128} height={128} loading="lazy" decoding="async" alt="Data center building" className="h-full w-full object-cover" />
                       ) : p.slug === "hosting-services" ? (
-                        <img src={hostingServicesCardImg} alt="Hosting services illustration" className="h-full w-full object-cover" />
+                        <img src={hostingServicesCardImg} width={128} height={128} loading="lazy" decoding="async" alt="Hosting services illustration" className="h-full w-full object-cover" />
                       ) : p.slug === "it-infrastructure" ? (
-                        <img src={itInfrastructureCardImg} alt="IT infrastructure illustration" className="h-full w-full object-cover" />
+                        <img src={itInfrastructureCardImg} width={128} height={128} loading="lazy" decoding="async" alt="IT infrastructure illustration" className="h-full w-full object-cover" />
                       ) : (
                         <Icon className="h-6 w-6 text-[hsl(140_70%_60%)]" />
                       )}

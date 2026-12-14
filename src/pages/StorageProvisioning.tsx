@@ -243,6 +243,16 @@ const StorageProvisioning = () => {
         </div>
       </section>
 
+      {/* Related services */}
+      <section className="section">
+        <div className="container-wd max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Related services</h2>
+          <p className="text-muted-foreground">
+            Protect your data with <a href="/data-center-services/backup-and-dr" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">backup and disaster recovery</a>, attach storage to <a href="/data-center-services/dedicated-servers" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">dedicated servers</a> or your own hardware in <a href="/data-center-services/colocation" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">server colocation</a>, and pair it with <a href="/data-center-services/database-hosting" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">managed database hosting</a>.
+          </p>
+        </div>
+      </section>
+
       <CTABand />
     </PublicLayout>
   );

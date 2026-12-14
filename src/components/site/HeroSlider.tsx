@@ -2,9 +2,9 @@ import { useEffect, useState, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import dcImg from "@/assets/hero-datacenter.jpg";
-import hostImg from "@/assets/hero-hosting.jpg";
-import itImg from "@/assets/hero-itinfra.jpg";
+import dcImg from "@/assets/hero-datacenter.jpg?w=1600&format=webp&quality=72";
+import hostImg from "@/assets/hero-hosting.jpg?w=1600&format=webp&quality=72";
+import itImg from "@/assets/hero-itinfra.jpg?w=1600&format=webp&quality=72";
 
 type Slide = {
   title: string;
@@ -85,6 +85,7 @@ const HeroSlider = () => {
               width={1920}
               height={1080}
               loading={i === 0 ? "eager" : "lazy"}
+              decoding={i === 0 ? undefined : "async"}
               className={`hero-slide-image absolute inset-0 h-full w-full object-cover ${i === idx ? "hero-slide-image-active" : ""}`}
             />
             {/* Overlays for legibility */}

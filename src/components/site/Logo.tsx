@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import logoFull from "@/assets/wulardata-logo.png";
-import logoIcon from "@/assets/wulardata-icon.png";
+import logoIcon from "@/assets/wulardata-icon.png?w=192&format=webp&quality=80";
 
 interface LogoProps {
   /** Force a single variant; default auto-switches by breakpoint */

@@ -223,6 +223,16 @@ const ApplicationHosting = () => {
         </div>
       </section>
 
+      {/* Related services */}
+      <section className="section">
+        <div className="container-wd max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Related services</h2>
+          <p className="text-muted-foreground">
+            Store your data on <a href="/data-center-services/database-hosting" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">managed database hosting</a>, scale out with <a href="/data-center-services/vps" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">VPS hosting</a> or <a href="/data-center-services/dedicated-servers" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">dedicated servers</a>, and add <a href="/data-center-services/storage-provisioning" className="font-semibold text-[hsl(var(--deep-blue))] hover:underline">storage provisioning</a> for files and backups.
+          </p>
+        </div>
+      </section>
+
       <CTABand />
     </PublicLayout>
   );
