@@ -81,6 +81,7 @@ const HeroSlider = () => {
             key={s.title}
             className={`absolute inset-0 transition-opacity duration-500 ease-out motion-reduce:transition-none ${i === idx ? "opacity-100 z-10" : "opacity-0 z-0"}`}
             aria-hidden={i !== idx}
+            {...({ inert: i !== idx ? "" : undefined } as Record<string, string | undefined>)}
           >
             {/* Background image */}
             <img

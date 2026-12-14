@@ -64,7 +64,7 @@ const Footer = () => {
         <div className="grid gap-10 lg:grid-cols-4 xl:grid-cols-[repeat(7,minmax(0,1fr))]">
           {cols.map(c => (
             <div key={c.title}>
-              <h4 className="text-white text-sm font-semibold mb-4">{c.title}</h4>
+              <h2 className="text-white text-sm font-semibold mb-4">{c.title}</h2>
               <ul className="space-y-2">
                 {c.links.map(l => (
                   <li key={l.name}>
@@ -75,7 +75,7 @@ const Footer = () => {
             </div>
           ))}
           <div>
-            <h4 className="text-white text-sm font-semibold mb-4">{newsletterTitle}</h4>
+            <h2 className="text-white text-sm font-semibold mb-4">{newsletterTitle}</h2>
             <p className="text-sm mb-3">{newsletterText}</p>
             <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
               <input type="email" required placeholder="you@company.com" className="flex-1 rounded-md bg-white/10 border border-white/20 px-3 py-2 text-sm text-white placeholder:text-white/60 focus:outline-none focus:border-[hsl(var(--cyan))]" />

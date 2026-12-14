@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -5,27 +6,27 @@ import { Toaster } from "@/components/ui/toaster";
 import WhatsAppButton from "@/components/site/WhatsAppButton";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index";
-import NotFound from "./pages/NotFound";
-import PillarPage from "./pages/PillarPage";
-import ServicePage from "./pages/ServicePage";
-import DedicatedServers from "./pages/DedicatedServers";
-import VPS from "./pages/VPS";
-import ApplicationHosting from "./pages/ApplicationHosting";
-import DatabaseHosting from "./pages/DatabaseHosting";
-import StorageProvisioning from "./pages/StorageProvisioning";
-import BackupAndDR from "./pages/BackupAndDR";
-import About from "./pages/About";
-import Contact from "./pages/Contact";
-import Auth from "./pages/Auth";
-import ResetPassword from "./pages/ResetPassword";
-import Dashboard from "./pages/portal/Dashboard";
-import Quotes from "./pages/portal/Quotes";
-import Tickets from "./pages/portal/Tickets";
-import Profile from "./pages/portal/Profile";
-import Admin from "./pages/portal/Admin";
-import DynamicPage from "./pages/DynamicPage";
+const NotFound = lazy(() => import("./pages/NotFound"));
+const PillarPage = lazy(() => import("./pages/PillarPage"));
+const ServicePage = lazy(() => import("./pages/ServicePage"));
+const DedicatedServers = lazy(() => import("./pages/DedicatedServers"));
+const VPS = lazy(() => import("./pages/VPS"));
+const ApplicationHosting = lazy(() => import("./pages/ApplicationHosting"));
+const DatabaseHosting = lazy(() => import("./pages/DatabaseHosting"));
+const StorageProvisioning = lazy(() => import("./pages/StorageProvisioning"));
+const BackupAndDR = lazy(() => import("./pages/BackupAndDR"));
+const About = lazy(() => import("./pages/About"));
+const Contact = lazy(() => import("./pages/Contact"));
+const Auth = lazy(() => import("./pages/Auth"));
+const ResetPassword = lazy(() => import("./pages/ResetPassword"));
+const Dashboard = lazy(() => import("./pages/portal/Dashboard"));
+const Quotes = lazy(() => import("./pages/portal/Quotes"));
+const Tickets = lazy(() => import("./pages/portal/Tickets"));
+const Profile = lazy(() => import("./pages/portal/Profile"));
+const Admin = lazy(() => import("./pages/portal/Admin"));
+const DynamicPage = lazy(() => import("./pages/DynamicPage"));
 import ManagedPage from "./components/cms/ManagedPage";
-import LegalPage from "./pages/legal/LegalPage";
+const LegalPage = lazy(() => import("./pages/legal/LegalPage"));
 
 const queryClient = new QueryClient();
 
@@ -35,6 +36,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
         <Routes>
           <Route path="/" element={<ManagedPage slug="home"><Index /></ManagedPage>} />
           <Route path="/home" element={<Navigate to="/" replace />} />
@@ -64,6 +66,7 @@ const App = () => (
           <Route path="/:pageSlug" element={<DynamicPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
         <WhatsAppButton />
       </BrowserRouter>
     </TooltipProvider>

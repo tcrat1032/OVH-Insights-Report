@@ -194,7 +194,7 @@ const Index = () => {
           <div className="text-center mb-12">
             <p className="eyebrow mb-2">What we do</p>
             <h2 className="text-3xl md:text-4xl font-extrabold">Three pillars. One partner.</h2>
-            <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">From bare-metal infrastructure to domains and managed services — everything your business needs to run online.</p>
+            <p className="text-foreground/80 mt-3 max-w-2xl mx-auto">From bare-metal infrastructure to domains and managed services — everything your business needs to run online.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {PILLARS.map(p => {
