@@ -28,7 +28,7 @@ const FEATURES = [
 ];
 
 const DedicatedServers = () => {
-  useSeo({ title: 'Dedicated Servers in India — Bare Metal Pricing | WularData', description: 'Single-tenant Intel Xeon and AMD EPYC dedicated servers in Indian data centers with NVMe storage, unmetered bandwidth and a 99.9% uptime SLA.' });
+  useSeo({ title: 'Bare Metal & Dedicated Servers India | WularData', description: 'Single-tenant Intel Xeon and AMD EPYC dedicated servers in Indian data centers with NVMe storage, unmetered bandwidth and a 99.9% uptime SLA.' });
   const [range, setRange] = useState<ServerRange | "All">("All");
   const [brand, setBrand] = useState<"All" | "Intel" | "AMD">("All");
   const [minRam, setMinRam] = useState<number>(0);
@@ -133,7 +133,7 @@ const DedicatedServers = () => {
           <div className="grid md:grid-cols-12 gap-8 items-center">
             <div className="md:col-span-7">
               <p className="eyebrow text-[hsl(var(--cyan))] mb-2">WularData Bare Metal</p>
-              <h1 className="text-3xl md:text-5xl font-extrabold mb-4">Dedicated Servers — full bare-metal range</h1>
+              <h1 className="text-3xl md:text-5xl font-extrabold mb-4">Bare Metal & Dedicated Servers in India</h1>
               <p className="text-white/85 md:text-lg mb-6">
                 Single-tenant Intel and AMD servers with NVMe storage, unmetered bandwidth, anti-DDoS and 24×7 NOC support — provisioned within 2 business hours from our own Indian data centres.
               </p>

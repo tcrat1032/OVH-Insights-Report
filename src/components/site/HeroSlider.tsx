@@ -15,6 +15,7 @@ type Slide = {
   href: string;
   ctaLabel: string;
   image: string;
+  alt: string;
 };
 
 const SLIDES: Slide[] = [
@@ -27,6 +28,7 @@ const SLIDES: Slide[] = [
     href: "/data-center-services",
     ctaLabel: "Explore Colocation & Cloud",
     image: dcImg,
+    alt: "Server racks in a WularData data centre",
   },
   {
     title: "Domain Registration & Web Hosting",
@@ -37,6 +39,7 @@ const SLIDES: Slide[] = [
     href: "/hosting-services",
     ctaLabel: "Explore Web Hosting & Domains",
     image: hostImg,
+    alt: "Web hosting and domain registration on Indian infrastructure",
   },
   {
     title: "Managed IT Support & Consulting",
@@ -47,6 +50,7 @@ const SLIDES: Slide[] = [
     href: "/it-infrastructure",
     ctaLabel: "Explore Managed IT Services",
     image: itImg,
+    alt: "Managed IT support and network monitoring",
   },
 ];
 
@@ -81,7 +85,7 @@ const HeroSlider = () => {
             {/* Background image */}
             <img
               src={s.image}
-              alt=""
+              alt={s.alt}
               width={1920}
               height={1080}
               loading={i === 0 ? "eager" : "lazy"}

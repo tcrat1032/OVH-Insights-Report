@@ -8,6 +8,12 @@ import { PILLARS } from "@/data/services";
 import { ArrowRight } from "lucide-react";
 import { useCmsServices } from "@/lib/cms";
 
+const PILLAR_TITLES: Record<string, string> = {
+  "data-center-services": "Data Center & Colocation Services India | WularData",
+  "hosting-services": "Domain, Web Hosting & Business Email India | WularData",
+  "it-infrastructure": "Managed IT Services & Support India | WularData",
+};
+
 const PillarPage = () => {
   const { pathname } = useLocation();
   const slug = pathname.replace(/^\//, "");
@@ -16,7 +22,7 @@ const PillarPage = () => {
   const managedServices = cmsServices.filter(service => service.pillar_slug === slug);
 
   useSeo({
-    title: pillar ? `${pillar.name} — ${pillar.tagline} | WularData` : "WularData",
+    title: PILLAR_TITLES[slug] ?? "WularData",
     description: pillar?.description.slice(0, 155),
     path: `/${slug}`,
   });
