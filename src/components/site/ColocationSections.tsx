@@ -16,7 +16,7 @@ export default function ColocationSections() {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE },
         { "@type": "ListItem", position: 2, name: "Data Center & Colocation", item: `${SITE}/data-center-services` },
         { "@type": "ListItem", position: 3, name: "Server Colocation", item: `${SITE}/data-center-services/colocation` },
       ],

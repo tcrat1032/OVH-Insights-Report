@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useSeo } from "@/lib/seo";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import FaqAccordion from "@/components/site/FaqAccordion";
 import CTABand from "@/components/site/CTABand";
 import { STORAGE_PRODUCTS, STORAGE_CATEGORIES, type StorageCategory } from "@/data/storageProducts";
@@ -54,6 +55,10 @@ const StorageProvisioning = () => {
 
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[
+        { name: "Data Center & Colocation", path: "/data-center-services" },
+        { name: "Storage Provisioning", path: "/data-center-services/storage-provisioning" },
+      ]} />
       {/* Hero */}
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16 md:py-24">

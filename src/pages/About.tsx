@@ -1,5 +1,6 @@
 import { useSeo } from "@/lib/seo";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import CTABand from "@/components/site/CTABand";
 import { Building2, Target, Users, MapPin } from "lucide-react";
 import { useEffect } from "react";
@@ -9,6 +10,7 @@ const About = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[{ name: "About", path: "/about" }]} />
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-20">
           <p className="eyebrow text-[hsl(var(--cyan))] mb-3">About WularData</p>

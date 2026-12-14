@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useSeo } from "@/lib/seo";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import FaqAccordion from "@/components/site/FaqAccordion";
 import CTABand from "@/components/site/CTABand";
 import { DB_ENGINES, DB_CATEGORIES, type DBEngineCategory } from "@/data/databaseHosting";
@@ -56,6 +57,10 @@ const DatabaseHosting = () => {
 
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[
+        { name: "Data Center & Colocation", path: "/data-center-services" },
+        { name: "Database Hosting", path: "/data-center-services/database-hosting" },
+      ]} />
       {/* Hero */}
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16 md:py-24">

@@ -1,5 +1,6 @@
 import { useSeo } from "@/lib/seo";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { z } from "zod";
@@ -65,6 +66,7 @@ const Contact = () => {
 
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[{ name: "Contact", path: "/contact" }]} />
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16">
           <p className="eyebrow text-[hsl(var(--cyan))] mb-2">Contact us</p>

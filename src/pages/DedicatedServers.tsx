@@ -72,7 +72,7 @@ const DedicatedServers = () => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://wulardata.com/" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://wulardata.com" },
         { "@type": "ListItem", position: 2, name: "Data Center & Colocation", item: "https://wulardata.com/data-center-services" },
         { "@type": "ListItem", position: 3, name: "Dedicated Servers", item: "https://wulardata.com/data-center-services/dedicated-servers" },
       ],

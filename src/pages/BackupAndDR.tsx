@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useSeo } from "@/lib/seo";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import FaqAccordion from "@/components/site/FaqAccordion";
 import CTABand from "@/components/site/CTABand";
 import { BACKUP_PRODUCTS, BACKUP_CATEGORIES, type BackupCategory } from "@/data/backupProducts";
@@ -64,6 +65,10 @@ const BackupAndDR = () => {
 
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[
+        { name: "Data Center & Colocation", path: "/data-center-services" },
+        { name: "Backup & DR", path: "/data-center-services/backup-and-dr" },
+      ]} />
       {/* Hero */}
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16 md:py-24">

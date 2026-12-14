@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation, Navigate, Link } from "react-router-dom";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import { useSeo } from "@/lib/seo";
 import ServiceCard from "@/components/site/ServiceCard";
 import CTABand from "@/components/site/CTABand";
@@ -42,6 +43,7 @@ const PillarPage = () => {
 
   return (
     <PublicLayout>
+      <BreadcrumbJsonLd items={[{ name: pillar.name, path: `/${pillar.slug}` }]} />
       {/* Hero */}
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16 md:py-24">

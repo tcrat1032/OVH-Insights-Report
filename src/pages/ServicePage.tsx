@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import SlaLinkedText from "@/components/site/SlaLinkedText";
 import NotFound from "./NotFound";
 import PublicLayout from "@/components/site/PublicLayout";
+import BreadcrumbJsonLd from "@/components/site/BreadcrumbJsonLd";
 import CTABand from "@/components/site/CTABand";
 import { PILLARS } from "@/data/services";
 import { SERVICE_DETAILS } from "@/data/serviceDetails";
@@ -48,6 +49,12 @@ const ServicePage = () => {
 
   return (
     <PublicLayout>
+      {!isColocation && (
+        <BreadcrumbJsonLd items={[
+          { name: pillar.name, path: `/${pillar.slug}` },
+          { name: service.name, path: `/${pillar.slug}/${service.slug}` },
+        ]} />
+      )}
       <section className="bg-gradient-hero text-white">
         <div className="container-wd py-16 md:py-20">
           <nav className="text-xs text-white/70 mb-4 flex flex-wrap items-center gap-2">
