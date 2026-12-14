@@ -15,6 +15,13 @@
       "when": 1795801503601,
       "tag": "0001_restrict_cms_media_metadata_reads",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797243523399,
+      "tag": "0002_quote_request_alerts",
+      "breakpoints": true
     }
   ]
 }
