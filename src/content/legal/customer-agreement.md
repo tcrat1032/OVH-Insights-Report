@@ -14,7 +14,7 @@ This Agreement takes effect on the earliest of the date you (a) click "I Accept"
 - **Fees** means the charges for the Services as set out in the applicable Order, quotation or published price list.
 - **Order** means an order placed through the Customer Portal, a signed quotation, a proposal you have accepted, or any other ordering document agreed between us.
 - **Policies** means the Service Terms, Service Level Agreement, Acceptable Use Policy, Privacy Policy, Cookie Policy, Refund & Cancellation Policy and Website Terms of Use published at [wulardata.com/legal](/legal), as updated from time to time.
-- **Services** means the services we provide to you under an Order, including data centre, colocation, dedicated server, VPS, cloud, Forex VPS, backup and disaster recovery, hosting, email, domain, database and IT managed services.
+- **Services** means the services we provide to you under an Order, including data centre, colocation, dedicated server, VPS, cloud, backup and disaster recovery, hosting, email, domain, database and IT managed services.
 - **Suggestions** means feedback, ideas or recommendations you give us about the Services.
 - **Third-Party Content** means software, operating systems, licences, images or other material supplied by a third party and made available with or through the Services.
 - **WularData Materials** means our software, documentation, tools, configurations, knowledge-base articles and other material we provide to you, excluding Third-Party Content and Customer Content.

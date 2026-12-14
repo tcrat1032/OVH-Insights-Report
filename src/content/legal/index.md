@@ -7,7 +7,7 @@ This page brings together the agreements and policies that apply when you use se
 ## Our legal documents
 
 - [**Customer Agreement**](/legal/customer-agreement) — the master contract between you and WularData for all paid services: accounts, fees, suspension, termination, liability and dispute resolution.
-- [**Service Terms**](/legal/service-terms) — additional terms for specific services, including VPS and cloud servers, dedicated servers, colocation, Forex VPS, domains, email, backup and managed IT services.
+- [**Service Terms**](/legal/service-terms) — additional terms for specific services, including VPS and cloud servers, dedicated servers, colocation, domains, email, backup and managed IT services.
 - [**Service Level Agreement**](/legal/sla) — our uptime and support commitments and the service credits you can claim if we miss them.
 - [**Acceptable Use Policy**](/legal/acceptable-use) — what you may not do with our services or network.
 - [**Privacy Policy**](/legal/privacy) — how we collect, use, store and protect personal data, in line with the Digital Personal Data Protection Act, 2023.

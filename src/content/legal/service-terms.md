@@ -42,9 +42,9 @@ These Service Terms apply in addition to the Customer Agreement and govern your 
 
 **2.3 Bandwidth.** Bandwidth and data-transfer allowances are as stated in your plan. Usage above your allowance may be charged at our published rates or throttled, as stated in your Order.
 
-## 3. Forex and trading VPS
+## 3. Trading VPS
 
-**3.1** Forex VPS plans provide hosting for trading platforms and expert advisers. We do not provide trading, investment or financial advice and are not responsible for any trading decisions, orders, losses or missed trades, whether or not caused by latency, downtime or connectivity issues.
+**3.1** Trading VPS plans provide hosting for trading platforms and expert advisers. We do not provide trading, investment or financial advice and are not responsible for any trading decisions, orders, losses or missed trades, whether or not caused by latency, downtime or connectivity issues.
 
 **3.2** Latency figures we publish are indicative measurements to specific broker servers at the time of testing and are not guaranteed.
 
@@ -100,4 +100,4 @@ These Service Terms apply in addition to the Customer Agreement and govern your 
 
 ## 10. Services hosted outside India
 
-Where you choose a data centre location outside India (such as our European location in France), Customer Content will be stored and processed in that country and will be subject to its laws. You are responsible for confirming that hosting your data in that location is permitted for your use case.
+Where you choose a data centre location outside India, Customer Content will be stored and processed in that country and will be subject to its laws. You are responsible for confirming that hosting your data in that location is permitted for your use case.

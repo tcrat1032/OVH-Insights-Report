@@ -92,7 +92,7 @@ const HOSTING_PLANS = [
 const Index = () => {
   useSeo({
     title: "India Cloud Hosting, Colocation & Dedicated Servers | WularData",
-    description: "WularData provides cloud hosting, colocation, dedicated servers, VPS, backup and managed IT services from data centers in Noida, Faridabad and Himachal Pradesh.",
+    description: "WularData provides cloud hosting, colocation, dedicated servers, VPS, backup and managed IT from data centres in Faridabad (Delhi NCR), Mohali and Kalka.",
     path: "/",
   });
   return (
@@ -108,7 +108,7 @@ const Index = () => {
               Cloud Hosting, Colocation and Dedicated Servers in India
             </h1>
             <p className="max-w-4xl text-[15px] leading-relaxed text-foreground md:text-base">
-              WularData is an Indian data center and cloud services company. We run dedicated servers, VPS hosting, colocation and backup services from our own data centers in Noida, Faridabad and Himachal Pradesh, so your servers, your data and your customers' data stay in India.
+              WularData is an Indian data center and cloud services company. We run dedicated servers, VPS hosting, colocation and backup services from our own data centres in Faridabad (Delhi NCR), Mohali (Chandigarh Tricity) and Kalka (Haryana), so your servers, your data and your customers' data stay in India.
             </p>
 
             <div className="mt-12">

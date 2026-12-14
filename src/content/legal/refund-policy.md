@@ -13,7 +13,7 @@ This guarantee:
 - applies once per customer, to the first VPS or cloud server order on an Account;
 - covers the plan's recurring Fee only, and does not cover setup fees, software licences (such as Windows Server or control panels), additional IP addresses, domain names or other add-ons;
 - does not apply to accounts that have been suspended or terminated for breach of the Acceptable Use Policy or the Customer Agreement, or where the order was placed using false information; and
-- does not apply to Forex VPS orders that have been used for live trading, or to any custom or enterprise configuration ordered by quotation.
+- does not apply to any custom or enterprise configuration ordered by quotation.
 
 ## 2. Services that are not refundable
 
