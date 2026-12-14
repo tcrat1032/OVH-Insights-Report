@@ -5,6 +5,9 @@ import { Button } from "@/components/ui/button";
 import dcImg from "@/assets/hero-datacenter.jpg?w=1600&format=webp&quality=72";
 import hostImg from "@/assets/hero-hosting.jpg?w=1600&format=webp&quality=72";
 import itImg from "@/assets/hero-itinfra.jpg?w=1600&format=webp&quality=72";
+import dcSet from "@/assets/hero-datacenter.jpg?w=800;1600&format=webp&quality=72&as=srcset";
+import hostSet from "@/assets/hero-hosting.jpg?w=800;1600&format=webp&quality=72&as=srcset";
+import itSet from "@/assets/hero-itinfra.jpg?w=800;1600&format=webp&quality=72&as=srcset";
 
 type Slide = {
   title: string;
@@ -15,6 +18,7 @@ type Slide = {
   href: string;
   ctaLabel: string;
   image: string;
+  srcSet: string;
   alt: string;
 };
 
@@ -28,6 +32,7 @@ const SLIDES: Slide[] = [
     href: "/data-center-services",
     ctaLabel: "Explore Colocation & Cloud",
     image: dcImg,
+    srcSet: dcSet,
     alt: "Server racks in a WularData data centre",
   },
   {
@@ -39,6 +44,7 @@ const SLIDES: Slide[] = [
     href: "/hosting-services",
     ctaLabel: "Explore Web Hosting & Domains",
     image: hostImg,
+    srcSet: hostSet,
     alt: "Web hosting and domain registration on Indian infrastructure",
   },
   {
@@ -50,13 +56,31 @@ const SLIDES: Slide[] = [
     href: "/it-infrastructure",
     ctaLabel: "Explore Managed IT Services",
     image: itImg,
+    srcSet: itSet,
     alt: "Managed IT support and network monitoring",
   },
 ];
 
 const AUTO_MS = 6000;
 
+// Preload the first slide (LCP image). The prerender saves the live DOM, so
+// this tag lands in the static homepage HTML with the hashed file names.
+const useHeroPreload = () => {
+  useEffect(() => {
+    if (document.head.querySelector('link[data-wd-hero-preload]')) return;
+    const link = document.createElement("link");
+    link.rel = "preload";
+    link.as = "image";
+    link.setAttribute("fetchpriority", "high");
+    link.setAttribute("imagesrcset", dcSet);
+    link.setAttribute("imagesizes", "100vw");
+    link.setAttribute("data-wd-hero-preload", "");
+    document.head.appendChild(link);
+  }, []);
+};
+
 const HeroSlider = () => {
+  useHeroPreload();
   const [idx, setIdx] = useState(0);
   const [paused, setPaused] = useState(false);
 
@@ -86,11 +110,14 @@ const HeroSlider = () => {
             {/* Background image */}
             <img
               src={s.image}
+              srcSet={s.srcSet}
+              sizes="100vw"
               alt={s.alt}
               width={1920}
               height={1080}
               loading={i === 0 ? "eager" : "lazy"}
-              decoding={i === 0 ? undefined : "async"}
+              decoding="async"
+              {...(i === 0 ? { fetchpriority: "high" } : {})}
               className={`hero-slide-image absolute inset-0 h-full w-full object-cover ${i === idx ? "hero-slide-image-active" : ""}`}
             />
             {/* Overlays for legibility */}
