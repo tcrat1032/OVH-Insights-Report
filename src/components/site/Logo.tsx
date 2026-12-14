@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logoFull from "@/assets/wulardata-logo.png";
+import logoFull from "@/assets/wulardata-logo.png?w=192&format=webp&quality=80";
 import logoIcon from "@/assets/wulardata-icon.png?w=192&format=webp&quality=80";
 
 interface LogoProps {
