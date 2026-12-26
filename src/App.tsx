@@ -15,6 +15,7 @@ const ApplicationHosting = lazy(() => import("./pages/ApplicationHosting"));
 const DatabaseHosting = lazy(() => import("./pages/DatabaseHosting"));
 const StorageProvisioning = lazy(() => import("./pages/StorageProvisioning"));
 const BackupAndDR = lazy(() => import("./pages/BackupAndDR"));
+const Amc = lazy(() => import("./pages/Amc"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Auth = lazy(() => import("./pages/Auth"));
@@ -49,6 +50,7 @@ const App = () => (
           <Route path="/data-center-services/backup-and-dr" element={<ManagedPage slug="data-center-services/backup-and-dr"><BackupAndDR /></ManagedPage>} />
           <Route path="/hosting-services" element={<ManagedPage slug="hosting-services"><PillarPage /></ManagedPage>} />
           <Route path="/it-infrastructure" element={<ManagedPage slug="it-infrastructure"><PillarPage /></ManagedPage>} />
+          <Route path="/it-infrastructure/amc" element={<ManagedPage slug="it-infrastructure/amc"><Amc /></ManagedPage>} />
           <Route path="/about" element={<ManagedPage slug="about"><About /></ManagedPage>} />
           <Route path="/contact" element={<ManagedPage slug="contact"><Contact /></ManagedPage>} />
           <Route path="/legal" element={<LegalPage />} />

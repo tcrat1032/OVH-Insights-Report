@@ -1,4 +1,4 @@
-import { Server, HardDrive, AppWindow, Database, Archive, ShieldCheck, Globe, Mail, Code2, Wrench, GitBranch, Cpu, Cloud } from "lucide-react";
+import { Server, HardDrive, AppWindow, Database, Archive, ShieldCheck, Globe, Mail, Code2, Wrench, GitBranch, Cpu, Cloud, CalendarCheck } from "lucide-react";
 
 export type Service = {
   slug: string;
@@ -145,6 +145,12 @@ export const PILLARS: Pillar[] = [
         shortDesc: "On-site break-fix across India for servers and network gear.",
         longDesc: "Multi-vendor hardware support with 4-hour and next-business-day response options across major Indian cities.",
         features: ["Multi-vendor (Dell, HPE, Cisco, Juniper)", "4-hour response option", "Spare parts inventory", "Pan-India coverage", "AMC contracts", "Asset lifecycle reporting"],
+      },
+      {
+        slug: "amc", name: "AMC", icon: CalendarCheck,
+        shortDesc: "Annual maintenance contracts for your business IT.",
+        longDesc: "Preventive maintenance, monitoring and fault repair for your hardware and software under one annual contract, with on-site engineers across Delhi NCR and Chandigarh Tricity.",
+        features: ["Scheduled preventive maintenance", "Remote, on-site or hybrid support", "Hardware and application faults", "Optional spare parts cover", "SLA agreed in writing"],
       },
     ],
   },

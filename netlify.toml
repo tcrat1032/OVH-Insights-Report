@@ -126,6 +126,11 @@
   status = 200
 
 [[redirects]]
+  from = "/it-infrastructure/amc"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
   from = "/auth"
   to = "/index.html"
   status = 200

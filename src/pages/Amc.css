@@ -1,0 +1,53 @@
+/* AMC page: WularData logo colours, scoped to this page, and its animations. */
+.amc {
+  --deep-blue: 211 95% 37%;      /* logo blue: buttons, links, icons */
+  --royal: 215 100% 18%;         /* logo navy: button hover */
+  --primary: 211 95% 37%;
+  --primary-mid: 211 95% 37%;
+  --ring: 211 95% 37%;
+  --cyan: 28 100% 51%;           /* logo orange: main call to action, highlights */
+  --accent: 28 100% 51%;
+  --accent-foreground: 215 100% 14%;
+  --foreground: 215 60% 13%;     /* navy-black text */
+  --card-foreground: 215 60% 13%;
+  --gradient-hero: linear-gradient(135deg, hsl(215 100% 12%) 0%, hsl(215 100% 18%) 50%, hsl(211 95% 33%) 100%);
+  --shadow-card: 0 1px 3px 0 hsl(215 100% 18% / .06), 0 4px 16px -2px hsl(215 100% 18% / .08);
+  --shadow-elevated: 0 8px 24px -4px hsl(215 100% 18% / .18);
+  color: hsl(var(--foreground));
+}
+.amc .btn-cta { color: hsl(215 100% 14%); }
+.amc { --amc-green: 103 90% 24%; --amc-green-bright: 99 55% 58%; --amc-navy: 215 100% 18%; }
+.amc .text-green { color: hsl(var(--amc-green)); }
+.amc .text-green-bright { color: hsl(var(--amc-green-bright)); }
+.amc .bg-green-soft { background: hsl(100 45% 94%); }
+.amc .bg-green-brand { background: linear-gradient(120deg, hsl(105 96% 15%), hsl(103 85% 24%)); }
+.amc .bg-close { background: linear-gradient(115deg, hsl(215 100% 12%) 0%, hsl(215 100% 18%) 45%, hsl(105 85% 20%) 100%); }
+.amc .label { display: block; margin-bottom: .5rem; font-size: .875rem; font-weight: 600; color: hsl(var(--amc-green)); }
+.amc .rule { height: 4px; background: linear-gradient(90deg, hsl(28 100% 51%) 0 25%, hsl(211 95% 37%) 25% 60%, hsl(var(--amc-green)) 60% 100%); transform-origin: left; animation: amc-rule 1.2s ease-out both; }
+.amc .photo { overflow: hidden; }
+.amc .photo img { transition: transform .7s ease; }
+.amc .lift { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+@media (hover: hover) {
+  .amc .lift:hover { transform: translateY(-5px); box-shadow: var(--shadow-elevated); border-color: hsl(var(--amc-green) / .5); }
+  .amc .lift:hover .photo img, .amc .photo:hover img { transform: scale(1.05); }
+}
+.amc .enter { animation: amc-enter .7s ease-out both; }
+.amc .hero-photo img { animation: amc-zoom 18s ease-in-out infinite alternate; }
+.amc .float { animation: amc-float 5s ease-in-out infinite; }
+.amc .float.late { animation-delay: -2.5s; }
+.amc .pulse { position: relative; }
+.amc .pulse::after { content: ""; position: absolute; inset: 0; border-radius: 999px; background: inherit; animation: amc-pulse 2s ease-out infinite; }
+.amc .beat { stroke-dasharray: 900; animation: amc-beat 5s linear infinite; }
+.amc-motion [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s ease; }
+.amc-motion [data-reveal="left"] { transform: translateX(-34px); }
+.amc-motion [data-reveal="right"] { transform: translateX(34px); }
+.amc-motion [data-reveal].is-in { opacity: 1; transform: none; }
+@keyframes amc-enter { from { opacity: 0; transform: translateY(18px); } }
+@keyframes amc-zoom { to { transform: scale(1.07); } }
+@keyframes amc-float { 50% { transform: translateY(-9px); } }
+@keyframes amc-pulse { from { opacity: .7; transform: scale(1); } to { opacity: 0; transform: scale(3); } }
+@keyframes amc-beat { from { stroke-dashoffset: 900; } 60%, to { stroke-dashoffset: 0; } }
+@keyframes amc-rule { from { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { .amc *, .amc *::after { animation: none !important; transition: none !important; } }
+@media print { .amc-motion [data-reveal] { opacity: 1; transform: none; } }
+@media (scripting: none) { .amc-motion [data-reveal] { opacity: 1; transform: none; } }

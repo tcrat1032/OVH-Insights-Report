@@ -3,7 +3,7 @@ import { useSeo } from "@/lib/seo";
 import CTABand from "@/components/site/CTABand";
 import HeroSlider from "@/components/site/HeroSlider";
 import { Link } from "react-router-dom";
-import { ArrowRight, ShieldCheck, Server, Globe, Wrench, Cpu, HardDrive, Archive, CheckCircle2, Database, Mail, AppWindow } from "lucide-react";
+import { ArrowRight, ShieldCheck, Server, Globe, Wrench, CalendarCheck, Cpu, HardDrive, Archive, CheckCircle2, Database, Mail, AppWindow } from "lucide-react";
 import { PILLARS } from "@/data/services";
 import dataCenterCardImg from "@/assets/data-center-card.png?w=128&format=webp&quality=80";
 import hostingServicesCardImg from "@/assets/hosting-services-card.png?w=128&format=webp&quality=80";
@@ -59,6 +59,13 @@ const MANAGED_IT_PLANS = [
     linkText: "Explore IT support →",
     href: "/it-infrastructure/it-managed-services",
     icon: Wrench,
+  },
+  {
+    title: "IT AMC (Annual Maintenance Contract)",
+    description: "Preventive maintenance, monitoring and fault repair for your hardware and software under one annual contract.",
+    linkText: "Explore IT AMC →",
+    href: "/it-infrastructure/amc",
+    icon: CalendarCheck,
   },
 ];
 

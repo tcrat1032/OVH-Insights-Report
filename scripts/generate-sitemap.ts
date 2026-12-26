@@ -16,7 +16,7 @@ interface SitemapEntry {
 // Update a route's date only when that page's content changes. These are
 // page-specific content dates, not sitemap or build-generation dates.
 const LAST_MODIFIED_BY_ROUTE: Record<string, string> = {
-  "/": "2026-12-14",
+  "/": "2026-12-26",
   "/data-center-services": "2026-10-15",
   "/data-center-services/dedicated-servers": "2026-11-27",
   "/data-center-services/vps": "2026-11-27",
@@ -31,10 +31,11 @@ const LAST_MODIFIED_BY_ROUTE: Record<string, string> = {
   "/hosting-services/web-hosting": "2026-12-14",
   "/hosting-services/app-development": "2026-12-14",
   "/hosting-services/business-email": "2026-12-14",
-  "/it-infrastructure": "2026-10-15",
-  "/it-infrastructure/it-managed-services": "2026-12-14",
+  "/it-infrastructure": "2026-12-26",
+  "/it-infrastructure/it-managed-services": "2026-12-26",
   "/it-infrastructure/consulting-and-migration": "2026-12-14",
-  "/it-infrastructure/hardware-support": "2026-12-14",
+  "/it-infrastructure/hardware-support": "2026-12-26",
+  "/it-infrastructure/amc": "2026-12-26",
   "/about": "2026-10-15",
   "/contact": "2026-10-15",
   "/legal": "2026-10-21",
@@ -72,6 +73,7 @@ const PILLAR_SERVICES: Record<string, string[]> = {
     "it-managed-services",
     "consulting-and-migration",
     "hardware-support",
+    "amc",
   ],
 };
 
