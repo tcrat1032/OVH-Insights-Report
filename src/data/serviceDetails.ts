@@ -199,7 +199,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   "it-infrastructure/it-managed-services": {
     related: {
       heading: "Related services",
-      body: "Add on-site [hardware support](/it-infrastructure/hardware-support), plan a move with [consulting and migration](/it-infrastructure/consulting-and-migration), run workloads on [dedicated servers](/data-center-services/dedicated-servers) and protect them with [backup and DR](/data-center-services/backup-and-dr).",
+      body: "Add on-site [hardware support](/it-infrastructure/hardware-support) or an [IT AMC](/it-infrastructure/amc), plan a move with [consulting and migration](/it-infrastructure/consulting-and-migration), run workloads on [dedicated servers](/data-center-services/dedicated-servers) and protect them with [backup and DR](/data-center-services/backup-and-dr).",
     },
     overview: [
       "We take responsibility for the day-to-day running of your servers, network and end-user IT: monitoring, patching, backup verification, incident response and change management, under a written SLA with a named technical account manager.",
@@ -259,7 +259,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   "it-infrastructure/hardware-support": {
     related: {
       heading: "Related services",
-      body: "Combine hardware cover with [IT managed services](/it-infrastructure/it-managed-services), house your equipment in [server colocation](/data-center-services/colocation), plan upgrades with [consulting and migration](/it-infrastructure/consulting-and-migration) and expand capacity with [storage provisioning](/data-center-services/storage-provisioning).",
+      body: "Put your equipment on an [annual maintenance contract](/it-infrastructure/amc), combine hardware cover with [IT managed services](/it-infrastructure/it-managed-services), house your equipment in [server colocation](/data-center-services/colocation), plan upgrades with [consulting and migration](/it-infrastructure/consulting-and-migration) and expand capacity with [storage provisioning](/data-center-services/storage-provisioning).",
     },
     overview: [
       "Multi-vendor hardware support for servers, storage arrays, switches and firewalls across India — as an annual maintenance contract or on a per-incident basis, including equipment whose manufacturer warranty has expired.",
@@ -282,7 +282,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       { q: "Can you support hardware you did not sell us?", a: "Yes. Most of what we support was bought elsewhere. We audit the estate first, record model and serial numbers, confirm which platforms we can obtain spares for, and tell you plainly if a device cannot be covered." },
       { q: "Where is four-hour response available?", a: "In the metros and cities where we have resident engineers and a spares cache, including Delhi NCR and the Chandigarh tricity area. Elsewhere we offer next-business-day, and we confirm the tier per site in writing before the contract starts." },
-      { q: "Are spare parts included in an AMC?", a: "Standard field-replaceable parts — disks, power supplies, memory, fans and common network modules — are included. Major assemblies such as system boards and controllers are quoted separately, and the exclusion list is part of the contract." },
+      { q: "Are spare parts included in an AMC?", a: "Spare parts cover is optional. You can add it to your AMC when you sign up, and the parts it covers are listed in your contract. Without it, we diagnose the fault and quote for any part before replacing it." },
     ],
   },
 };
